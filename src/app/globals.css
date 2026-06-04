@@ -1,26 +1,21 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Colores de SpotFinder */
+  --color-spotfinder-bg: #0d1514;
+  --color-spotfinder-card: #151d1d;
+  --color-spotfinder-border: #2e3636;
+  --color-spotfinder-cyan: #01f2f2;
+  --color-spotfinder-text: #dbe4e3;
+  --color-spotfinder-muted: #8b9d9c;
+
+  /* Tipografías personalizadas */
+  --font-sans: var(--font-space-grotesk), sans-serif;
+  --font-mono: var(--font-fira-code), monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Forzar el fondo oscuro por defecto */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-spotfinder-bg);
+  color: var(--color-spotfinder-text);
 }
